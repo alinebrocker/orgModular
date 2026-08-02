@@ -1,0 +1,1 @@
+export const BASE_URL = "https://api.sistema-moderno.local/v1";

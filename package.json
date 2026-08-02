@@ -1,0 +1,8 @@
+{
+  "name": "orgmodular",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node src/tests/CadastroTest.js && node src/tests/LoginTest.js"
+  }
+}
